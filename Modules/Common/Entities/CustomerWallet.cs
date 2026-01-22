@@ -1,0 +1,53 @@
+﻿using Newtonsoft.Json.Converters;
+using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
+using Yellowblock.Utils;
+
+namespace NeoBankContainers.Services.Core.API.Modules.Common.Entities
+{
+    public class CustomerWallet
+    {
+        public Guid Id { get; set; }
+        public Guid WalletId { get; set; }
+        public string? Network { get; set; }
+        public string? AccNoOrCryptoAddress { get; set; }
+        public string? CoinNetworkId { get; set; }
+        public decimal? Amount { get; set; }
+        public Guid? ProductId { get; set; }
+        public string? Currency { get; set; }
+        public string? Type { get; set; }
+        public string? Provider { get; set; }
+        public string? CardType { get; set; }
+        public string? ProviderProgramId { get; set; }
+        public string? AccountHolderStatus { get; set; }
+        public string? AccountId { get; set; }
+        public string? BBAN { get; set; }
+        public string? BIC { get; set; }
+        public string? BankCountry { get; set; }
+        public string? BankStatus { get; set; }
+        [Required]
+        [JsonConverter(typeof(StringEnumConverter))]
+        public RecordStatus? Status { get; set; }
+        public string? Resonforcancelation { get; set; }
+        public string? Logo { get; set; }
+        public string? State { get; set; }
+        public string? CreatedBy { get; set; }
+        public DateTime? CreatedDate { get; set; }
+        public DateTime? ModifiedDate { get; set; }
+        public string? ModifiedBy { get; set; }
+        public Guid? CustomerId { get; set; }
+        public string? CurrencyType { get; set; }
+        public string? CardTradeNo { get; set; }
+        public string? ProductName { get; set; }
+        public int? Recorder { get; set; }
+         public Guid? AddressId { get; set; }
+        public string? EnvelopeNumber { get; set; }
+        public bool? IHaveCard { get; set; }
+        public string? AdminState { get; set; }
+        public string? AdditioanldocforActiveCard { get; set; }
+        public string? AppName { get; set; }
+        public string? OwnerShipType { get; set; }
+        public Guid? AssignedTo { get; set; }
+        public string? BankReferenceId { get; set; }
+    }
+}
